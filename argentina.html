@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Argentina 2027 • Memórias de Viagem</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial,sans-serif;
+    background:#0f172a;
+    color:white;
+}
+
+.hero{
+    height:45vh;
+    background:
+    linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.65)),
+    url('https://cdn.projectexpedition.com/wp-content/uploads/2017/05/mendoza.jpg');
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.hero h1{
+    font-size:3rem;
+    margin-bottom:10px;
+}
+
+.hero p{
+    color:#e2e8f0;
+}
+
+.container{
+    max-width:1400px;
+    margin:auto;
+    padding:50px 20px;
+}
+
+.summary{
+    background:#1e293b;
+    padding:25px;
+    border-radius:16px;
+    margin-bottom:35px;
+}
+
+.summary h2{
+    margin-bottom:15px;
+}
+
+.summary p{
+    color:#cbd5e1;
+    line-height:1.7;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:#1e293b;
+    border-radius:18px;
+    overflow:hidden;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-6px);
+}
+
+.card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.content{
+    padding:20px;
+}
+
+.content h3{
+    margin-bottom:8px;
+}
+
+.content p{
+    color:#cbd5e1;
+    margin-bottom:15px;
+}
+
+.btn{
+    display:inline-block;
+    background:#2563eb;
+    color:white;
+    text-decoration:none;
+    padding:10px 16px;
+    border-radius:10px;
+}
+
+.btn:hover{
+    background:#1d4ed8;
+}
+
+.btn-disabled{
+    background:#475569;
+    cursor:not-allowed;
+    pointer-events:none;
+    opacity:.8;
+}
+
+.back{
+    display:inline-block;
+    margin-bottom:30px;
+    color:#93c5fd;
+    text-decoration:none;
+}
+
+footer{
+    text-align:center;
+    padding:30px;
+    color:#94a3b8;
+}
+
+</style>
+</head>
+<body>
+
+<section class="hero">
+    <h1>🇦🇷 Argentina 2027</h1>
+    <p>Vinícolas aos pés dos Andes, Buenos Aires em família e Porto Alegre no caminho</p>
+</section>
+
+<div class="container">
+
+<a class="back" href="index.html">
+← Voltar para todas as viagens
+</a>
+
+<div class="summary">
+
+<h2>📍 Destinos Visitados</h2>
+
+<p>
+
+🍷 Mendoza<br>
+🏙️ Buenos Aires<br>
+🌅 Porto Alegre
+
+</p>
+
+</div>
+
+<div class="grid">
+
+<!-- MENDOZA -->
+<!-- TODO: trocar o botão desativado pelo link do álbum do Google Fotos -->
+
+<div class="card">
+
+<img src="https://cdn.projectexpedition.com/wp-content/uploads/2017/05/mendoza.jpg">
+
+<div class="content">
+<h3>🍷 Mendoza</h3>
+<p>Vinícolas do Vale do Uco, Andes ao fundo e a Andeluna.</p>
+<a class="btn btn-disabled" href="#">
+Álbum em breve
+</a>
+</div>
+
+</div>
+
+<!-- BUENOS AIRES -->
+<!-- TODO: trocar o botão desativado pelo link do álbum do Google Fotos -->
+
+<div class="card">
+
+<img src="https://www.wideworldtrips.com/wp-content/uploads/2020/12/obelisco-ba.jpg">
+
+<div class="content">
+<h3>🏙️ Buenos Aires</h3>
+<p>Obelisco, avenidas largas e a família da Fernanda junto.</p>
+<a class="btn btn-disabled" href="#">
+Álbum em breve
+</a>
+</div>
+
+</div>
+
+<!-- PORTO ALEGRE -->
+<!-- TODO: trocar o botão desativado pelo link do álbum do Google Fotos -->
+
+<div class="card">
+
+<img src="https://www.viajar.com.br/media/2026/12/fb62e442-00cf-46ea-a86c-f54d07677f7f.jpg">
+
+<div class="content">
+<h3>🌅 Porto Alegre</h3>
+<p>Usina do Gasômetro e o pôr do sol no Guaíba.</p>
+<a class="btn btn-disabled" href="#">
+Álbum em breve
+</a>
+</div>
+
+</div>
+
+</div>
+</div>
+
+<footer>
+❤️ Argentina 2027 • Lucio & Fernanda
+</footer>
+
+</body>
+</html>
